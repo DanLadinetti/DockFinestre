@@ -26,7 +26,7 @@ Dock Finestre lavora direttamente sul **Dock di Apple**. Con più monitor, il Do
   - clic sull'anteprima → apre quella finestra
   - **✕** o clic con la rotellina → chiude la finestra; chiusa l'ultima, l'app esce del tutto
 - **Mouse fermo su un'anteprima**: la finestra appare a grandezza reale.
-- **Più monitor**: su ogni monitor c'è il Dock, con anteprime, clic, nome dell'app e menu col tasto destro. Il Dock di Apple resta fisso su un monitor (di serie quello del portatile) e non salta più da uno schermo all'altro: si sceglie dal menu con **Dock di Apple fisso su**. Si spegne tutto dal menu con **Dock su tutti i monitor**.
+- **Più monitor**: su ogni monitor c'è il Dock, con anteprime, clic, nome dell'app e menu col tasto destro. Il Dock di Apple resta fisso su un monitor (di serie quello del portatile) e non salta più da uno schermo all'altro: si sceglie dal menu con **Dock di Apple fisso su**. Le finestre ingrandite si fermano sopra la copia del Dock, come con il Dock vero. Si spegne tutto dal menu con **Dock su tutti i monitor**.
 - **Icona nella barra dei menu**: attivi o disattivi le funzioni e scegli la velocità dell'anteprima.
 
 ## Installazione
