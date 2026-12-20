@@ -15,7 +15,7 @@
 
 ## Cosa fa
 
-Dock Finestre lavora direttamente sul **Dock di Apple**, senza aggiungere barre nuove.
+Dock Finestre lavora direttamente sul **Dock di Apple**. Con più monitor, il Dock compare **su tutti i monitor** insieme, identico e con le stesse funzioni.
 
 - **Clic sull'icona di un'app con una finestra**
   - se è la finestra attiva → si **riduce a icona**
@@ -26,6 +26,7 @@ Dock Finestre lavora direttamente sul **Dock di Apple**, senza aggiungere barre 
   - clic sull'anteprima → apre quella finestra
   - **✕** o clic con la rotellina → chiude la finestra; chiusa l'ultima, l'app esce del tutto
 - **Mouse fermo su un'anteprima**: la finestra appare a grandezza reale.
+- **Più monitor**: su ogni monitor c'è il Dock, con anteprime, clic, nome dell'app e menu col tasto destro. Si spegne dal menu con **Dock su tutti i monitor**.
 - **Icona nella barra dei menu**: attivi o disattivi le funzioni e scegli la velocità dell'anteprima.
 
 ## Installazione
